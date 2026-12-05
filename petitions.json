@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T19:55:25Z",
+  "updated": "2026-12-05T19:31:31Z",
   "petitions": {
     "trolley-diversion": {
       "name": "Trolley Diversion",
@@ -40,7 +40,11 @@
     },
     "parking-protected-bike-lanes": {
       "name": "Parking Protected Bike Lanes",
-      "signers": 119
+      "signers": 120
+    },
+    "smart-loading-zones-action": {
+      "name": "Smart Loading Zones Action",
+      "signers": 25
     }
   },
   "forms": {
