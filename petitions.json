@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T19:31:31Z",
+  "updated": "2026-12-06T19:32:14Z",
   "petitions": {
     "trolley-diversion": {
       "name": "Trolley Diversion",
@@ -20,7 +20,7 @@
     },
     "speed-cameras": {
       "name": "Speed Cameras",
-      "signers": 522
+      "signers": 523
     },
     "zz-test-petition": {
       "name": "ZZ Test Petition",
@@ -44,7 +44,7 @@
     },
     "smart-loading-zones-action": {
       "name": "Smart Loading Zones Action",
-      "signers": 25
+      "signers": 31
     }
   },
   "forms": {
