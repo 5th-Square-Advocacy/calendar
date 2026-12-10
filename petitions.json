@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T00:47:42Z",
+  "updated": "2026-12-10T01:44:50Z",
   "petitions": {
     "trolley-diversion": {
       "name": "Trolley Diversion",
@@ -20,7 +20,7 @@
     },
     "speed-cameras": {
       "name": "Speed Cameras",
-      "signers": 523
+      "signers": 524
     },
     "zz-test-petition": {
       "name": "ZZ Test Petition",
@@ -32,7 +32,7 @@
     },
     "accelerate-petition": {
       "name": "Accelerate Petition",
-      "signers": 854
+      "signers": 890
     },
     "logan-square-action": {
       "name": "Logan Square Action",
@@ -40,11 +40,11 @@
     },
     "parking-protected-bike-lanes": {
       "name": "Parking Protected Bike Lanes",
-      "signers": 120
+      "signers": 128
     },
     "smart-loading-zones-action": {
       "name": "Smart Loading Zones Action",
-      "signers": 36
+      "signers": 38
     }
   },
   "forms": {
